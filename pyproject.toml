@@ -1,0 +1,17 @@
+[project]
+name = "backstory"
+version = "0.1.0"
+description = "Daily AI news digest that picks what matters and explains the context."
+readme = "README.md"
+authors = [
+    { name = "Sabrina Cristan", email = "sabrina.cristan@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+backstory = "backstory:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
