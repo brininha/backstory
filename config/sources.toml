@@ -7,6 +7,7 @@ summary_max_chars = 500
 
 [[sources]]
 name = "g1"
+topics = ["general"]
 url = "https://g1.globo.com/rss/g1/"
 summary_field = "description"
 credit = "g1"
@@ -15,6 +16,7 @@ crawl_delay_seconds = 0
 
 [[sources]]
 name = "g1 Mundo"
+topics = ["world"]
 url = "https://g1.globo.com/rss/g1/mundo/"
 summary_field = "description"
 credit = "g1"
@@ -23,6 +25,7 @@ crawl_delay_seconds = 0
 
 [[sources]]
 name = "Agência Brasil"
+topics = ["general", "brazil"]
 url = "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
 summary_field = "description"
 credit = "Agência Brasil"
@@ -31,6 +34,7 @@ crawl_delay_seconds = 10
 
 [[sources]]
 name = "Jornal da USP"
+topics = ["science", "technology"]
 url = "https://jornal.usp.br/feed/"
 summary_field = "description"
 credit = "Jornal da USP"
@@ -39,6 +43,7 @@ crawl_delay_seconds = 0
 
 [[sources]]
 name = "Agência Câmara"
+topics = ["politics"]
 url = "https://www.camara.leg.br/noticias/rss/ultimas-noticias"
 summary_field = "content_encoded"
 credit = "Câmara dos Deputados"
