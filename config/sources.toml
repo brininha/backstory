@@ -1,0 +1,46 @@
+# sources.toml: the news feeds Backstory reads every day.
+# Rules and test results for each source are in docs/adr/0002-news-sources.md
+
+[defaults]
+user_agent = "backstory (https://github.com/brininha/backstory)"
+summary_max_chars = 500
+
+[[sources]]
+name = "g1"
+url = "https://g1.globo.com/rss/g1/"
+summary_field = "description"
+credit = "g1"
+include_author = false
+crawl_delay_seconds = 0
+
+[[sources]]
+name = "g1 Mundo"
+url = "https://g1.globo.com/rss/g1/mundo/"
+summary_field = "description"
+credit = "g1"
+include_author = false
+crawl_delay_seconds = 0
+
+[[sources]]
+name = "Agência Brasil"
+url = "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+summary_field = "description"
+credit = "Agência Brasil"
+include_author = false
+crawl_delay_seconds = 10
+
+[[sources]]
+name = "Jornal da USP"
+url = "https://jornal.usp.br/feed/"
+summary_field = "description"
+credit = "Jornal da USP"
+include_author = true
+crawl_delay_seconds = 0
+
+[[sources]]
+name = "Agência Câmara"
+url = "https://www.camara.leg.br/noticias/rss/ultimas-noticias"
+summary_field = "content_encoded"
+credit = "Câmara dos Deputados"
+include_author = true
+crawl_delay_seconds = 0
