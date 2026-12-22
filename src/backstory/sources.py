@@ -49,11 +49,13 @@ def read_source(source: dict, defaults: dict, feed_text: str | None = None) -> l
     feed = feedparser.parse(
         feed_text or source["url"], agent=defaults["user_agent"]
     )
+    # error threatment
     if feed.bozo and not feed.entries:
         logger.warning("Could not read feed %s: %s", source["name"], feed.bozo_exception)
         return []
 
     articles = []
+    # colecting articles
     for entry in feed.entries:
         if not entry.get("link") or not entry.get("title") or not entry.get("published_parsed"):
             logger.warning("Skipping item without link/title/date in %s", source["name"])
