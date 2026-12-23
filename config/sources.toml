@@ -4,6 +4,7 @@
 [defaults]
 user_agent = "backstory (https://github.com/brininha/backstory)"
 summary_max_chars = 500
+timeout_seconds = 10  # give up on a source that takes longer than this
 
 [[sources]]
 name = "g1"
